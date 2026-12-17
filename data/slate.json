@@ -1,6 +1,6 @@
 {
- "props_src": "E0:pin(421p,71d) \u00b7 SP1:pin(461p,71d) \u00b7 D1:pin(367p,71d) \u00b7 F1:pin(424p,71d)",
- "generated": "2026-12-16T19:29:48+00:00",
+ "props_src": "E0:pin(421p,72d) \u00b7 SP1:pin(461p,72d) \u00b7 D1:pin(367p,72d) \u00b7 F1:pin(424p,72d)",
+ "generated": "2026-12-17T15:51:16+00:00",
  "slate_date": null,
  "slate_end": null,
  "leagues": {
@@ -879,7 +879,7 @@
    }
   ]
  },
- "note": "E0: 1140 results \u00b7 SP1: 1140 results \u00b7 D1: 918 results \u00b7 F1: 918 results \u00b7 fixtures: 0 \u00b7 xG overlay: 4115/4116 matches fit on xG (through 2026-05-24) \u00b7 props E0:pin(421p,71d) SP1:pin(461p,71d) D1:pin(367p,71d) F1:pin(424p,71d)",
+ "note": "E0: 1140 results \u00b7 SP1: 1140 results \u00b7 D1: 918 results \u00b7 F1: 918 results \u00b7 fixtures: 0 \u00b7 xG overlay: 4115/4116 matches fit on xG (through 2026-05-24) \u00b7 props E0:pin(421p,72d) SP1:pin(461p,72d) D1:pin(367p,72d) F1:pin(424p,72d)",
  "cal": {
   "n": 0
  }
